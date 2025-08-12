@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  background-color: #000000;
+  color: white;
+}
+a{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+a:hover{
+background-color: #cccccc;
+color:#000000;
+}
+a svg{
+  width: 25px;
+  height: 25px;
+}
+.box p{
+color: #000000;
+}
+.box span{
+  color: #000000;
+  font-size: 30px;
+}
+
